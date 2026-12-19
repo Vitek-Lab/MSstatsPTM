@@ -169,28 +169,28 @@ msstatsptm_format = DIANNtoMSstatsPTMFormat(
     fasta_protein_name = "entry_name", 
     use_log_file = FALSE
 )
-#> INFO  [2026-10-23 19:34:30] ** Raw data from DIANN imported successfully.
-#> INFO  [2026-10-23 19:34:30] ** Filtering on Q.Value < 0.01
-#> INFO  [2026-10-23 19:34:30] ** MBR was used to analyze the data. Now setting names and filtering
-#> INFO  [2026-10-23 19:34:30] -- LibPGQValue < 0.01
-#> INFO  [2026-10-23 19:34:30] -- LibQValue < 0.01
-#> INFO  [2026-10-23 19:34:30] ** Raw data from DIANN cleaned successfully.
-#> INFO  [2026-10-23 19:34:30] ** Using provided annotation.
-#> INFO  [2026-10-23 19:34:30] ** Run labels were standardized to remove symbols such as '.' or '%'.
-#> INFO  [2026-10-23 19:34:30] ** The following options are used:
+#> INFO  [2026-12-19 17:13:15] ** Raw data from DIANN imported successfully.
+#> INFO  [2026-12-19 17:13:15] ** Filtering on Q.Value < 0.01
+#> INFO  [2026-12-19 17:13:15] ** MBR was used to analyze the data. Now setting names and filtering
+#> INFO  [2026-12-19 17:13:15] -- LibPGQValue < 0.01
+#> INFO  [2026-12-19 17:13:15] -- LibQValue < 0.01
+#> INFO  [2026-12-19 17:13:15] ** Raw data from DIANN cleaned successfully.
+#> INFO  [2026-12-19 17:13:15] ** Using provided annotation.
+#> INFO  [2026-12-19 17:13:15] ** Run labels were standardized to remove symbols such as '.' or '%'.
+#> INFO  [2026-12-19 17:13:15] ** The following options are used:
 #>   - Features will be defined by the columns: PeptideSequence, PrecursorCharge, FragmentIon, ProductCharge
 #>   - Shared peptides will be removed.
 #>   - Proteins with single feature will not be removed.
 #>   - Features with less than 3 measurements across runs will be removed.
-#> INFO  [2026-10-23 19:34:30] ** Sequences containing DECOY, Decoys are removed.
-#> INFO  [2026-10-23 19:34:30] ** Sequences containing \(UniMod\:35\) are removed.
-#> INFO  [2026-10-23 19:34:30] ** Features with all missing measurements across runs are removed.
-#> INFO  [2026-10-23 19:34:30] ** Shared peptides are removed.
-#> INFO  [2026-10-23 19:34:30] ** Multiple measurements in a feature and a run are summarized by summaryforMultipleRows: max
-#> INFO  [2026-10-23 19:34:30] ** Features with one or two measurements across runs are removed.
-#> INFO  [2026-10-23 19:34:30] ** Run annotation merged with quantification data.
-#> INFO  [2026-10-23 19:34:30] ** Updated quantification data to make balanced design. Missing values are marked by NA
-#> INFO  [2026-10-23 19:34:30] ** Finished preprocessing. The dataset is ready to be processed by the dataProcess function.
+#> INFO  [2026-12-19 17:13:15] ** Sequences containing DECOY, Decoys are removed.
+#> INFO  [2026-12-19 17:13:15] ** Sequences containing \(UniMod\:35\) are removed.
+#> INFO  [2026-12-19 17:13:15] ** Features with all missing measurements across runs are removed.
+#> INFO  [2026-12-19 17:13:15] ** Shared peptides are removed.
+#> INFO  [2026-12-19 17:13:15] ** Multiple measurements in a feature and a run are summarized by summaryforMultipleRows: max
+#> INFO  [2026-12-19 17:13:15] ** Features with one or two measurements across runs are removed.
+#> INFO  [2026-12-19 17:13:15] ** Run annotation merged with quantification data.
+#> INFO  [2026-12-19 17:13:15] ** Updated quantification data to make balanced design. Missing values are marked by NA
+#> INFO  [2026-12-19 17:13:15] ** Finished preprocessing. The dataset is ready to be processed by the dataProcess function.
 
 head(msstatsptm_format$PTM)
 #>       ProteinName                          PeptideSequence PrecursorCharge
@@ -234,28 +234,28 @@ msstatsptm_format = DIANNtoMSstatsPTMFormat(
     use_log_file = FALSE,
     quantificationColumn = "auto"
 )
-#> INFO  [2026-10-23 19:34:30] ** Raw data from DIANN imported successfully.
-#> INFO  [2026-10-23 19:34:30] ** Filtering on Q.Value < 0.01
-#> INFO  [2026-10-23 19:34:30] ** MBR was used to analyze the data. Now setting names and filtering
-#> INFO  [2026-10-23 19:34:30] -- LibPGQValue < 0.01
-#> INFO  [2026-10-23 19:34:30] -- LibQValue < 0.01
-#> INFO  [2026-10-23 19:34:30] ** Raw data from DIANN cleaned successfully.
-#> INFO  [2026-10-23 19:34:30] ** Using provided annotation.
-#> INFO  [2026-10-23 19:34:30] ** Run labels were standardized to remove symbols such as '.' or '%'.
-#> INFO  [2026-10-23 19:34:30] ** The following options are used:
+#> INFO  [2026-12-19 17:13:15] ** Raw data from DIANN imported successfully.
+#> INFO  [2026-12-19 17:13:15] ** Filtering on Q.Value < 0.01
+#> INFO  [2026-12-19 17:13:15] ** MBR was used to analyze the data. Now setting names and filtering
+#> INFO  [2026-12-19 17:13:15] -- LibPGQValue < 0.01
+#> INFO  [2026-12-19 17:13:15] -- LibQValue < 0.01
+#> INFO  [2026-12-19 17:13:15] ** Raw data from DIANN cleaned successfully.
+#> INFO  [2026-12-19 17:13:15] ** Using provided annotation.
+#> INFO  [2026-12-19 17:13:15] ** Run labels were standardized to remove symbols such as '.' or '%'.
+#> INFO  [2026-12-19 17:13:15] ** The following options are used:
 #>   - Features will be defined by the columns: PeptideSequence, PrecursorCharge, FragmentIon, ProductCharge
 #>   - Shared peptides will be removed.
 #>   - Proteins with single feature will not be removed.
 #>   - Features with less than 3 measurements across runs will be removed.
-#> INFO  [2026-10-23 19:34:30] ** Sequences containing DECOY, Decoys are removed.
-#> INFO  [2026-10-23 19:34:30] ** Sequences containing \(UniMod\:35\) are removed.
-#> INFO  [2026-10-23 19:34:30] ** Features with all missing measurements across runs are removed.
-#> INFO  [2026-10-23 19:34:30] ** Shared peptides are removed.
-#> INFO  [2026-10-23 19:34:30] ** Multiple measurements in a feature and a run are summarized by summaryforMultipleRows: max
-#> INFO  [2026-10-23 19:34:30] ** Features with one or two measurements across runs are removed.
-#> INFO  [2026-10-23 19:34:30] ** Run annotation merged with quantification data.
-#> INFO  [2026-10-23 19:34:30] ** Updated quantification data to make balanced design. Missing values are marked by NA
-#> INFO  [2026-10-23 19:34:30] ** Finished preprocessing. The dataset is ready to be processed by the dataProcess function.
+#> INFO  [2026-12-19 17:13:15] ** Sequences containing DECOY, Decoys are removed.
+#> INFO  [2026-12-19 17:13:15] ** Sequences containing \(UniMod\:35\) are removed.
+#> INFO  [2026-12-19 17:13:15] ** Features with all missing measurements across runs are removed.
+#> INFO  [2026-12-19 17:13:15] ** Shared peptides are removed.
+#> INFO  [2026-12-19 17:13:15] ** Multiple measurements in a feature and a run are summarized by summaryforMultipleRows: max
+#> INFO  [2026-12-19 17:13:15] ** Features with one or two measurements across runs are removed.
+#> INFO  [2026-12-19 17:13:15] ** Run annotation merged with quantification data.
+#> INFO  [2026-12-19 17:13:15] ** Updated quantification data to make balanced design. Missing values are marked by NA
+#> INFO  [2026-12-19 17:13:15] ** Finished preprocessing. The dataset is ready to be processed by the dataProcess function.
 
 head(msstatsptm_format$PTM)
 #>       ProteinName                          PeptideSequence PrecursorCharge

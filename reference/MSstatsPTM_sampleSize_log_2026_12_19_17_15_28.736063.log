@@ -1,0 +1,5 @@
+INFO  [2026-12-19 17:15:28] ** MSstatsPTM - designSampleSizePTM function
+INFO  [2026-12-19 17:15:28] Desired fold change = 2 - 2.75
+INFO  [2026-12-19 17:15:28] FDR = 0.05
+INFO  [2026-12-19 17:15:28] Power = TRUE
+INFO  [2026-12-19 17:15:28] Power is calculated. - okay
